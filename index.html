@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Branding reference</title>
+<meta name="claude:search" content="A student reference website for branding that covers shapes in logos, fonts in logos, what makes a logo effective, slogans and taglines, and what makes a slogan effective. Students search topics, look up what colours, shapes and font traits mean, study real brand examples with enlargeable pictures, and try practice briefs and a slogan checker. It looks like a bold yellow and black design-school field guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Inter:wght@400;600;700&family=Nunito:wght@800&family=Cinzel:wght@600&family=Libre+Baskerville&family=Great+Vibes&family=Bungee&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111214);--ink:light-dark(#121212,#f1f1ee);--mut:light-dark(#555,#a9a9a4);--y:#ffd23f;--b:light-dark(#2343e8,#8fa0ff);--line:light-dark(#e2e2de,#2c2d31);--card:light-dark(#f5f5f1,#1b1c1f);--hd:"Archivo",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+a{color:var(--b)}
+h1,h2,h3,h4{font-family:var(--hd);line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(34px,6vw,56px);font-weight:900;font-stretch:112%}
+h2{font-size:clamp(26px,3.6vw,36px);font-weight:850;font-stretch:108%}
+h3{font-size:21px;font-weight:800}
+h4{font-size:16px;font-weight:800;margin-bottom:.25em}
+p{margin:0 0 .8em}ul,ol{margin:0 0 .8em;padding-inline-start:1.2em}li{margin:.15em 0}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,3vw,32px)}
+/* top bar */
+header.top{position:sticky;top:0;z-index:20;background:#121212;color:#fff}
+header.top .w{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap;padding-block:8px}
+.brand{font:900 19px/1 var(--hd);font-stretch:118%;color:#fff;text-decoration:none;display:flex;align-items:center;gap:8px}
+.brand i{width:22px;height:22px;background:var(--y);border-radius:50%;display:inline-block;box-shadow:8px 0 0 -3px #fff}
+nav.tabs{display:flex;gap:4px;overflow-x:auto;flex:1 1 420px;scrollbar-width:none}
+nav.tabs a{flex:none;color:#ddd;text-decoration:none;font-weight:600;font-size:15px;padding:10px 10px;border-radius:999px;min-height:44px;display:flex;align-items:center}
+nav.tabs a:hover{color:#fff;background:#2a2a2a}
+nav.tabs a[aria-current]{background:var(--y);color:#121212}
+.sb{position:relative;flex:1 1 200px;max-width:260px}
+.sb input{width:100%;font:16px Inter,sans-serif;padding:10px 14px;border-radius:999px;border:0;background:#2a2a2a;color:#fff;min-height:44px}
+.sb input::placeholder{color:#aaa}
+:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+header.top :focus-visible{outline-color:var(--y)}
+/* bands */
+.band{background:var(--y);color:#121212;padding:clamp(28px,5vw,56px) 0 26px}
+.band a{color:#121212}
+.band .goal{font-size:18px;max-width:62ch;margin-bottom:18px}
+.jump{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.jump a{flex:none;border:2px solid #121212;border-radius:999px;padding:8px 14px;text-decoration:none;font-weight:700;font-size:14px;min-height:44px;display:flex;align-items:center}
+.jump a:hover{background:#121212;color:var(--y)}
+section.view{padding-bottom:40px}
+.sec{padding-top:40px}
+.sec>h2{border-top:4px solid var(--ink);padding-top:12px}
+.lead{color:var(--mut);max-width:70ch;font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:18px;margin-top:18px}
+.card{background:var(--card);border-radius:14px;padding:20px;scroll-margin-top:80px}
+.card.full{grid-column:1/-1}
+.card.flash{animation:fl 1.6s}
+@keyframes fl{0%,40%{box-shadow:0 0 0 4px var(--b)}100%{box-shadow:0 0 0 0 transparent}}
+.mean{display:flex;flex-wrap:wrap;gap:6px;margin:.2em 0 .8em}
+.mean span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:14px;font-weight:600}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px;margin-top:10px}
+.g.lg{grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr))}
+figure{margin:0}
+.pl{all:unset;box-sizing:border-box;background:#fff;border:1px solid var(--line);border-radius:8px;aspect-ratio:4/3;display:grid;place-items:center;padding:10px;width:100%;cursor:zoom-in}
+.pl:focus-visible{outline:3px solid var(--b)}
+.pl img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+figure.wide{grid-column:1/-1}figure.wide .pl,figure.tall .pl{aspect-ratio:auto}
+figure.tall .pl img{max-height:520px}
+figcaption{font-size:13px;color:var(--mut);margin-top:5px;line-height:1.35}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+.pair>div{background:var(--bg);border-radius:10px;padding:14px}
+.tag{display:inline-block;background:#121212;color:var(--y);font-weight:800;font-size:13px;border-radius:6px;padding:2px 8px;margin-bottom:8px}
+details{background:var(--bg);border:2px solid var(--ink);border-radius:10px;padding:0 14px;margin-top:12px}
+details summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;list-style:none}
+details summary::before{content:"+";font:900 20px var(--hd);width:22px}
+details[open] summary::before{content:"–"}
+details[open]{padding-bottom:12px}
+.think{border-inline-start:6px solid var(--y);background:var(--card);padding:16px 18px;border-radius:0 12px 12px 0}
+.think h4{font-size:14px;color:var(--mut)}
+.q{font:700 19px/1.3 var(--hd)}
+blockquote{margin:.4em 0 .8em;font:800 22px/1.2 var(--hd);font-stretch:105%}
+blockquote small{display:block;font:600 14px Inter,sans-serif;color:var(--mut);margin-top:4px}
+.big{font:900 clamp(40px,7vw,72px)/1 var(--hd);color:var(--b)}
+.steps{display:grid;gap:10px;margin:10px 0;padding:0;list-style:none}
+.steps li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;margin:0}
+.steps b.n{background:var(--ink);color:var(--bg);font:900 16px var(--hd);width:34px;height:34px;border-radius:50%;display:grid;place-items:center}
+.btn{font:700 15px Inter,sans-serif;background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+input.f,textarea.f{width:100%;font:16px Inter,sans-serif;padding:12px 14px;border:2px solid var(--ink);border-radius:10px;background:var(--bg);color:var(--ink)}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--hd);font-weight:800}
+.scroll{overflow-x:auto}
+/* home */
+.hero{background:var(--y);color:#121212}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center;padding-block:clamp(28px,5vw,60px)}
+.hero p{font-size:18px;max-width:50ch}
+.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.mosaic div{background:#fff;border-radius:12px;aspect-ratio:1;display:grid;place-items:center;padding:14%;box-shadow:0 2px 0 #121212}
+.mosaic div:nth-child(3n+2){transform:translateY(14px)}
+.mosaic img{max-width:100%;max-height:100%;object-fit:contain}
+.areas{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:14px;margin-top:18px}
+.area{display:flex;flex-direction:column;background:var(--card);border-radius:14px;padding:18px;text-decoration:none;color:var(--ink);border:2px solid transparent}
+.area:hover{border-color:var(--ink)}
+.area .pl{pointer-events:none;margin-bottom:12px;aspect-ratio:16/9}
+.area h3{margin-bottom:6px}.area p{font-size:14px;color:var(--mut);margin:0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.chips button{font:700 14px Inter,sans-serif;border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.lk td:first-child{font-weight:800;font-family:var(--hd);white-space:nowrap}
+.lk td:nth-child(2){color:var(--mut);font-size:14px}
+.res{display:grid;gap:10px;margin-top:16px}
+.res a{display:block;background:var(--card);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink);border:2px solid transparent}
+.res a:hover{border-color:var(--ink)}
+.res small{color:var(--mut);display:block}
+mark{background:var(--y);color:#121212}
+/* font demo */
+.fd{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px;margin-top:12px}
+.fd div{background:var(--bg);border-radius:10px;padding:12px 14px;overflow:hidden}
+.fd .s{font-size:34px;line-height:1.15;overflow-wrap:anywhere;color:var(--ink);min-height:48px}
+.fd small{color:var(--mut);font-size:13px}
+.chk{list-style:none;padding:0}
+.chk li{display:flex;gap:10px;align-items:flex-start;padding:6px 0}
+.chk .ok{color:#0a7d3b;font-weight:800}.chk .no{color:#c4001a;font-weight:800}
+:root[data-theme=dark] .chk .ok{color:#5fd68f}:root[data-theme=dark] .chk .no{color:#ff7a88}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .chk .ok{color:#5fd68f}:root:not([data-theme=light]) .chk .no{color:#ff7a88}}
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+.tl>div{border-top:4px solid var(--ink);padding-top:10px}
+.yr{font:900 28px var(--hd);color:var(--b)}
+footer{background:#121212;color:#ccc;padding:30px 0;font-size:14px}
+footer a{color:var(--y)}
+dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1100px);max-height:92vh}
+dialog::backdrop{background:rgba(0,0,0,.82)}
+dialog img{max-width:100%;max-height:80vh;display:block;background:#fff;border-radius:10px;margin:auto}
+dialog p{color:#fff;text-align:center;margin:10px 0 0}
+dialog .x{position:absolute;top:6px;right:6px;width:44px;height:44px;border-radius:50%;border:0;background:#121212;color:#fff;font-size:22px;cursor:pointer}
+@media(max-width:760px){.hero .w{grid-template-columns:1fr}.mosaic{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.mosaic div{transform:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--ink)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top"><div class="w">
+<a class="brand" href="#home"><i></i>Branding reference</a>
+<nav class="tabs" aria-label="Topics">
+<a href="#home">Home</a><a href="#shapes">Shapes</a><a href="#fonts">Fonts</a><a href="#logos">Effective logos</a><a href="#slogans">Slogans &amp; taglines</a><a href="#effective-slogans">Effective slogans</a>
+</nav>
+<div class="sb"><input id="q" type="search" placeholder="Search: circle, serif, Nike…" aria-label="Search all topics" autocomplete="off"></div>
+</div></header>
+
+<main>
+<!-- ===================== SEARCH ===================== -->
+<section class="view" data-v="search" hidden>
+<div class="band"><div class="w"><h1 id="sh">Search</h1><p class="goal" id="sc"></p></div></div>
+<div class="w"><div class="res" id="res"></div></div>
+</section>
+
+<!-- ===================== HOME ===================== -->
+<section class="view" data-v="home">
+<div class="hero"><div class="w">
+<div>
+<h1>Every logo, font and slogan is a choice. Look up what each one says.</h1>
+<p>A quick reference for the branding unit: the meanings behind shapes, fonts and colours, what makes a logo or slogan work, and real brand breakdowns to study.</p>
+<div class="chips" style="margin:0"><a class="btn" href="#lookup" style="text-decoration:none;display:inline-flex;align-items:center">Meaning lookup</a><a class="btn alt" href="#terms" style="text-decoration:none;display:inline-flex;align-items:center;color:#121212;border-color:#121212">Key terms</a></div>
+</div>
+<div class="mosaic" aria-hidden="true">
+<div><img src="img/f6eeeb93.webp" alt=""></div><div><img src="img/ac46c096.webp" alt=""></div><div><img src="img/32048d68.webp" alt=""></div><div><img src="img/1b60bc9b.webp" alt=""></div>
+<div><img src="img/485aaaf8.webp" alt=""></div><div><img src="img/24253308.webp" alt=""></div><div><img src="img/4d2ec91b.webp" alt=""></div><div><img src="img/e00d9a97.webp" alt=""></div>
+<div><img src="img/dce6dc95.webp" alt=""></div><div><img src="img/b7be1e7c.webp" alt=""></div><div><img src="img/977fe5cc.webp" alt=""></div><div><img src="img/a50743ef.webp" alt=""></div>
+</div>
+</div></div>
+
+<div class="w">
+<div class="sec"><h2>Five areas</h2>
+<div class="areas">
+<a class="area" href="#shapes"><span class="pl"><img src="img/9bf311f0.webp" alt=""></span><h3>Shapes in logos</h3><p>Squares, triangles, circles, lines, abstract and organic shapes, and the three types of logos.</p></a>
+<a class="area" href="#fonts"><span class="pl"><img src="img/9d153ed0.webp" alt=""></span><h3>Fonts in logos</h3><p>Seven pairs of font traits, four font styles and the psychology behind type choices.</p></a>
+<a class="area" href="#logos"><span class="pl"><img src="img/765b1e09.webp" alt=""></span><h3>Effective logos</h3><p>The six characteristics every strong logo shares, plus six brand breakdowns.</p></a>
+<a class="area" href="#slogans"><span class="pl"><img src="img/92110897.webp" alt=""></span><h3>Slogans &amp; taglines</h3><p>What each one is, how they differ, what makes them great and why brands need them.</p></a>
+<a class="area" href="#effective-slogans"><span class="pl"><img src="img/20e97e2b.webp" alt=""></span><h3>Effective slogans</h3><p>Six principles of an effective slogan, ineffective examples and a slogan checker.</p></a>
+</div></div>
+
+<div class="sec" id="lookup"><h2>Meaning lookup</h2>
+<p class="lead">Every meaning taught in the unit, in one table. Filter by kind, or type in the search bar above to search everything.</p>
+<div class="chips" id="lkf" role="group" aria-label="Filter meanings"></div>
+<div class="scroll"><table class="lk stack" id="lk"><thead><tr><th>Choice</th><th>Kind</th><th>What it communicates</th><th>Seen in</th></tr></thead><tbody></tbody></table></div>
+</div>
+
+<div class="sec" id="terms"><h2>Key terms</h2>
+<div class="cards">
+<article class="card"><h3>Typographic logo</h3><p>Uses letters and words.</p><figure><button class="pl" type="button" aria-label="Enlarge: Coca-Cola and FedEx"><img src="img/27781be9.webp" alt="Coca-Cola and FedEx" loading="lazy"></button><figcaption>Coca-Cola and FedEx</figcaption></figure></article>
+<article class="card"><h3>Pictographic logo</h3><p>Uses pictures and visual images.</p><figure><button class="pl" type="button" aria-label="Enlarge: Apple"><img src="img/1dbd2dc0.webp" alt="Apple" loading="lazy"></button><figcaption>Apple</figcaption></figure></article>
+<article class="card"><h3>Combination logo</h3><p>Uses both typographic and pictographic elements.</p><figure><button class="pl" type="button" aria-label="Enlarge: Tostitos"><img src="img/be369abc.webp" alt="Tostitos" loading="lazy"></button><figcaption>Tostitos</figcaption></figure></article>
+<article class="card"><h3>Slogan</h3><p>A short and memorable phrase used in advertising for a brand, like a verbal logo. Promotes a company's <b>product campaign</b>. Can be longer than a tagline.</p><p><a href="#slogans">Slogans vs taglines →</a></p></article>
+<article class="card"><h3>Tagline</h3><p>A catchy phrase that evokes an image of a brand in the minds of customers. Promotes <b>the company itself</b> and often sits next to the logo.</p><p><a href="#slogans">Slogans vs taglines →</a></p></article>
+<article class="card"><h3>Font styles</h3><p><b>Serif</b>: small lines attached to the strokes. <b>Sans serif</b>: no serifs, more modern. <b>Script</b>: based on handwriting. <b>Display</b>: for headlines and attention.</p><p><a href="#fonts">Font styles →</a></p></article>
+</div></div>
+</div>
+</section>
+
+<!-- ===================== SHAPES ===================== -->
+<section class="view" data-v="shapes" hidden>
+<div class="band"><div class="w">
+<h1>Shapes in logos</h1>
+<p class="goal"><b>Goal:</b> explain the importance of shape choices when creating a logo. Logos are simple images, but they pack a lot of meaning, so think about which shapes communicate which message.</p>
+<nav class="jump" aria-label="On this page"><a href="#s-types">Logo types</a><a href="#s-square">Square</a><a href="#s-triangle">Triangle</a><a href="#s-circle">Circle</a><a href="#s-vertical">Vertical lines</a><a href="#s-horizontal">Horizontal lines</a><a href="#s-abstract">Abstract</a><a href="#s-organic">Organic</a><a href="#s-why">Why shapes</a><a href="#s-cases">Breakdowns</a><a href="#s-apple">Apple history</a><a href="#s-practice">Practice</a></nav>
+</div></div>
+<div class="w">
+
+<div class="sec"><div class="think"><h4>Think first</h4><p class="q">What qualities is Adidas trying to portray with its logo colour choices? What about its shape choices?</p>
+<div class="g lg" style="max-width:300px"><figure><button class="pl" type="button" aria-label="Enlarge: Adidas"><img src="img/2a58f3b4.webp" alt="Adidas" loading="lazy"></button><figcaption>Adidas</figcaption></figure></div>
+<details><summary>Show the answer</summary><div class="mean"><span>Black: bold, power, mysterious, exclusivity</span><span>White: modern, clean, simple</span><span>Triangle: invokes motion, speed and change</span></div></details></div></div>
+
+<div class="sec"><h2>Shapes carry meaning</h2>
+<div class="cards">
+<article class="card full" id="s-intro"><h3>Logos pack a lot of meaning</h3><p>Logos are simple images, but they pack a lot of meaning. It's important to think about which shapes communicate what message.</p><div class="g"><figure class="wide"><button class="pl" type="button" aria-label="Enlarge: Well-known logos built from simple shapes"><img src="img/cf480067.webp" alt="Well-known logos built from simple shapes" loading="lazy"></button><figcaption>Well-known logos built from simple shapes</figcaption></figure></div></article>
+<article class="card full" id="s-types"><h3>Three types of logos</h3>
+<div class="pair">
+<div><span class="tag">Typographic</span><p>Use letters and words.</p><figure><button class="pl" type="button" aria-label="Enlarge: Coca-Cola and FedEx"><img src="img/27781be9.webp" alt="Coca-Cola and FedEx" loading="lazy"></button><figcaption>Coca-Cola and FedEx</figcaption></figure></div>
+<div><span class="tag">Pictographic</span><p>Use pictures and visual images.</p><figure><button class="pl" type="button" aria-label="Enlarge: Apple"><img src="img/1dbd2dc0.webp" alt="Apple" loading="lazy"></button><figcaption>Apple</figcaption></figure></div>
+<div><span class="tag">Combination</span><p>Use a combination of both typographic and pictographic elements.</p><figure><button class="pl" type="button" aria-label="Enlarge: Tostitos"><img src="img/be369abc.webp" alt="Tostitos" loading="lazy"></button><figcaption>Tostitos</figcaption></figure></div>
+</div></article>
+<article class="card full" id="s-choices"><h3>Shape choices for logos</h3>
+<div class="mean"><span>Geometric (circle, square, triangle)</span><span>Directional</span><span>Abstract</span><span>Organic</span></div>
+<div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: AT&amp;T"><img src="img/63146832.webp" alt="AT&amp;T" loading="lazy"></button><figcaption>AT&amp;T</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: SoundCloud"><img src="img/c20a33d9.webp" alt="SoundCloud" loading="lazy"></button><figcaption>SoundCloud</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: The Home Depot"><img src="img/53ce8c4c.webp" alt="The Home Depot" loading="lazy"></button><figcaption>The Home Depot</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Shell"><img src="img/f031d32c.webp" alt="Shell" loading="lazy"></button><figcaption>Shell</figcaption></figure></div></article>
+</div></div>
+
+<div class="sec"><div class="think"><h4>Quick write</h4><p class="q">What do you think is the most common shape used in logos?</p><div class="g lg" style="max-width:300px"><figure><button class="pl" type="button" aria-label="Enlarge: Basic shapes"><img src="img/9bf311f0.webp" alt="Basic shapes" loading="lazy"></button><figcaption>Basic shapes</figcaption></figure></div><details><summary>Show the answer</summary><p class="big">Squares!</p></details></div></div>
+
+<div class="sec"><h2>Geometric shapes</h2>
+<div class="cards">
+<article class="card full" id="s-square"><h3>Square logos</h3>
+<div class="mean"><span>Power</span><span>Stability</span><span>Intelligence</span></div>
+<ul><li>Squares convey power, stability and intelligence.</li><li>Squares are more intimidating than round and soft shapes.</li><li>Squares are the most common shape used in logos.</li></ul>
+<div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Microsoft"><img src="img/b87ac350.webp" alt="Microsoft" loading="lazy"></button><figcaption>Microsoft</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: American Express"><img src="img/0b7db6d8.webp" alt="American Express" loading="lazy"></button><figcaption>American Express</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: H&amp;R Block"><img src="img/c7be7fab.webp" alt="H&amp;R Block" loading="lazy"></button><figcaption>H&amp;R Block</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: The Home Depot"><img src="img/53ce8c4c.webp" alt="The Home Depot" loading="lazy"></button><figcaption>The Home Depot</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Square"><img src="img/476c7086.webp" alt="Square" loading="lazy"></button><figcaption>Square</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Domino's Pizza"><img src="img/c9bcde14.webp" alt="Domino's Pizza" loading="lazy"></button><figcaption>Domino's Pizza</figcaption></figure></div></article>
+<article class="card full" id="s-triangle"><h3>Triangle logos</h3>
+<div class="mean"><span>Strength</span><span>Conflict</span><span>Speed</span></div>
+<ul><li>Triangles are associated with strength, conflict and speed.</li><li>Triangles are viewed as more aggressive and masculine than other shapes.</li><li><b>Point facing up:</b> change and tension.</li><li><b>Point facing down:</b> instability.</li></ul>
+<div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Delta"><img src="img/1b60bc9b.webp" alt="Delta" loading="lazy"></button><figcaption>Delta</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Mitsubishi Motors"><img src="img/be9c3188.webp" alt="Mitsubishi Motors" loading="lazy"></button><figcaption>Mitsubishi Motors</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Guess"><img src="img/b1cc6bfe.webp" alt="Guess" loading="lazy"></button><figcaption>Guess</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Prada"><img src="img/a12b004c.webp" alt="Prada" loading="lazy"></button><figcaption>Prada</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: CAT"><img src="img/0bba0e03.webp" alt="CAT" loading="lazy"></button><figcaption>CAT</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Google Drive"><img src="img/6607804b.webp" alt="Google Drive" loading="lazy"></button><figcaption>Google Drive</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Airbnb"><img src="img/ec2e38a2.webp" alt="Airbnb" loading="lazy"></button><figcaption>Airbnb</figcaption></figure></div></article>
+<article class="card full" id="s-circle"><h3>Circle logos</h3>
+<div class="mean"><span>Unity</span><span>Security</span><span>Protection</span><span>Continuity</span></div>
+<ul><li>Circles symbolise unity, security, protection and continuity.</li><li>Circles feel friendly, inviting and harmless, as soft and round shapes are less intimidating than sharp ones.</li><li><b>Multiple circles</b> represent community, love, support and infinity.</li></ul>
+<div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Olympic rings"><img src="img/5cb712d6.webp" alt="Olympic rings" loading="lazy"></button><figcaption>Olympic rings</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Pepsi"><img src="img/cc7ad3d3.webp" alt="Pepsi" loading="lazy"></button><figcaption>Pepsi</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Audi"><img src="img/24253308.webp" alt="Audi" loading="lazy"></button><figcaption>Audi</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Target"><img src="img/a50743ef.webp" alt="Target" loading="lazy"></button><figcaption>Target</figcaption></figure><figure class="wide"><button class="pl" type="button" aria-label="Enlarge: More circle logos: Expedia, Volkswagen, Vodafone, Timberland, Starbucks, Pinterest, Pepsi, AT&amp;T, NASA, GE, Beats"><img src="img/382557a2.webp" alt="More circle logos: Expedia, Volkswagen, Vodafone, Timberland, Starbucks, Pinterest, Pepsi, AT&amp;T, NASA, GE, Beats" loading="lazy"></button><figcaption>More circle logos: Expedia, Volkswagen, Vodafone, Timberland, Starbucks, Pinterest, Pepsi, AT&amp;T, NASA, GE, Beats</figcaption></figure></div></article>
+</div></div>
+
+<div class="sec"><h2>Lines</h2>
+<div class="cards">
+<article class="card" id="s-vertical"><h3>Vertical lines</h3>
+<div class="mean"><span>Masculinity</span><span>Aggression</span><span>Dominance</span><span>Courage</span></div>
+<p>Vertical lines are associated with masculinity and portray aggression, dominance and courage. They are used to guide your eyes in a direction, or to portray a shape.</p>
+<div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Viracon"><img src="img/a7260785.webp" alt="Viracon" loading="lazy"></button><figcaption>Viracon</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: SoundCloud"><img src="img/f15ddbac.webp" alt="SoundCloud" loading="lazy"></button><figcaption>SoundCloud</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Cisco"><img src="img/e5ae5060.webp" alt="Cisco" loading="lazy"></button><figcaption>Cisco</figcaption></figure></div></article>
+<article class="card" id="s-horizontal"><h3>Horizontal lines</h3>
+<div class="mean"><span>Calmness</span><span>Tranquility</span></div>
+<p>Horizontal lines are associated with calmness and tranquility.</p>
+<div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Spotify"><img src="img/dce6dc95.webp" alt="Spotify" loading="lazy"></button><figcaption>Spotify</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: DHL"><img src="img/24de0810.webp" alt="DHL" loading="lazy"></button><figcaption>DHL</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Adidas trefoil"><img src="img/fbed7f13.webp" alt="Adidas trefoil" loading="lazy"></button><figcaption>Adidas trefoil</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: AT&amp;T"><img src="img/5fb8d964.webp" alt="AT&amp;T" loading="lazy"></button><figcaption>AT&amp;T</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: IBM"><img src="img/6cf93cad.webp" alt="IBM" loading="lazy"></button><figcaption>IBM</figcaption></figure></div></article>
+</div></div>
+
+<div class="sec"><h2>Abstract and organic shapes</h2>
+<div class="cards">
+<article class="card" id="s-abstract"><h3>Abstract shapes</h3>
+<div class="mean"><span>Surprise</span><span>Uniqueness</span><span>Attention</span></div>
+<p>Abstract shapes surprise and capture attention with their uniqueness. They can also be a combination of multiple geometric shapes.</p>
+<div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Abstract figures"><img src="img/5f36e441.webp" alt="Abstract figures" loading="lazy"></button><figcaption>Abstract figures</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Abstract loop"><img src="img/aaf25119.webp" alt="Abstract loop" loading="lazy"></button><figcaption>Abstract loop</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Jumpstart"><img src="img/33d05bd9.webp" alt="Jumpstart" loading="lazy"></button><figcaption>Jumpstart</figcaption></figure></div></article>
+<article class="card" id="s-organic"><h3>Organically-shaped logos</h3>
+<p>Organic shapes portray natural or earth-oriented qualities. They resemble the shapes that occur in nature.</p>
+<table class="stack"><thead><tr><th>Shape</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>Earth: flowers</td><td>Hope, tranquility, femininity</td></tr>
+<tr><td>Rocks, trees</td><td>A sense of grounding</td></tr>
+<tr><td>Water shapes</td><td>Dynamism, fluidity, purification, change</td></tr>
+<tr><td>Air shapes</td><td>Life, knowledge, imagination, harmony, creativity</td></tr>
+<tr><td>Fire shapes</td><td>Passion, energy, inspiration, strength</td></tr>
+</tbody></table>
+<div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Firefox"><img src="img/8ad7e6f9.webp" alt="Firefox" loading="lazy"></button><figcaption>Firefox</figcaption></figure><figure class="wide"><button class="pl" type="button" aria-label="Enlarge: WWF, Shell, Puma, Somersby, Toblerone, Gatorade, Tropicana, Apple"><img src="img/3240fc54.webp" alt="WWF, Shell, Puma, Somersby, Toblerone, Gatorade, Tropicana, Apple" loading="lazy"></button><figcaption>WWF, Shell, Puma, Somersby, Toblerone, Gatorade, Tropicana, Apple</figcaption></figure></div></article>
+<article class="card full" id="s-why"><h3>Why do brands use shapes in their logos?</h3>
+<ul class="steps">
+<li><b class="n">1</b><span>Like colours, shapes can convey a particular <b>mood or emotion</b> to the customer.</span></li>
+<li><b class="n">2</b><span>Shapes can <b>emphasise</b> a particular section of the logo, or even control how a customer's eye travels through the whole design.</span></li>
+<li><b class="n">3</b><span>Shapes aid in <b>brand recognition</b> and help customers understand the brand and the logo.</span></li>
+</ul>
+<div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Expedia"><img src="img/1e47eb32.webp" alt="Expedia" loading="lazy"></button><figcaption>Expedia</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Beats"><img src="img/77036f1c.webp" alt="Beats" loading="lazy"></button><figcaption>Beats</figcaption></figure></div></article>
+</div></div>
+
+<div class="sec" id="s-cases"><h2>Brand breakdowns</h2>
+<div class="cards">
+<article class="card" id="s-starbucks"><h3>Starbucks</h3><p class="q">What qualities is Starbucks trying to portray with its logo colour and shape choices?</p><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Starbucks"><img src="img/32048d68.webp" alt="Starbucks" loading="lazy"></button><figcaption>Starbucks</figcaption></figure></div>
+<details><summary>Show the breakdown</summary><div class="mean"><span>Green: nature, wealth, growth</span><span>White: modern, clean, simple</span><span>Circle: friendly, inviting</span></div><p>Still to discuss: what do the mermaid and the crown add?</p></details></article>
+<article class="card" id="s-applecase"><h3>Apple</h3><p class="q">What qualities is Apple trying to portray with its logo?</p><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Apple (silver)"><img src="img/74638ea5.webp" alt="Apple (silver)" loading="lazy"></button><figcaption>Apple (silver)</figcaption></figure></div>
+<details><summary>Show the breakdown</summary><div class="mean"><span>Silver: technologically advanced, luxury, exclusivity</span></div><p>But what about the use of an apple, specifically one with a bite taken out? See the history below.</p></details></article>
+</div></div>
+
+<div class="sec" id="s-apple"><h2>How the Apple logo changed</h2>
+<div class="tl" style="margin-top:16px">
+<div><span class="yr">1976</span><h4>First logo</h4><p>Isaac Newton, who discovered gravity, sitting under an apple tree, which is where and how he discovered it. The frame carried a quote from the poet William Wordsworth: "Newton… a mind forever voyaging through strange seas of thought." Steve Jobs thought it too old-fashioned and hard to reproduce at a small size.</p><div class="g"><figure class="tall"><button class="pl" type="button" aria-label="Enlarge: Apple's first logo, 1976"><img src="img/dbe29814.webp" alt="Apple's first logo, 1976" loading="lazy"></button><figcaption>Apple's first logo, 1976</figcaption></figure></div></div>
+<div><span class="yr">1978</span><h4>Second logo</h4><p>Jobs wanted the name and logo fused as one and hired Rob Janoff. (The teacher notes date the change to 1977.)</p><ul><li><b>Rainbow colours:</b> it was the first computer with a colour display.</li><li><b>Apple shape:</b> created by drawing multiple real apples.</li><li><b>The bite:</b> so people wouldn't confuse it with a cherry tomato, and a play on bite/byte.</li></ul><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Rainbow Apple logo"><img src="img/485aaaf8.webp" alt="Rainbow Apple logo" loading="lazy"></button><figcaption>Rainbow Apple logo</figcaption></figure></div></div>
+<div><span class="yr">1998 on</span><h4>Updates</h4><p>Apple went for a more modern, monochromatic look: a flat, minimal apple, mainly in silver, white and black. A former Apple executive, Jean-Louis Gassée, called it "the symbol of lust and knowledge."</p></div>
+</div>
+<div class="g lg" style="margin-top:14px"><figure class="wide"><button class="pl" type="button" aria-label="Enlarge: Apple logo evolution: 1976 Isaac Newton, 1977–1998 rainbow, 1998 translucent, 1998–2000 monochrome, 2001–2007 aqua, current chrome and monochrome"><img src="img/f551e0a3.webp" alt="Apple logo evolution: 1976 Isaac Newton, 1977–1998 rainbow, 1998 translucent, 1998–2000 monochrome, 2001–2007 aqua, current chrome and monochrome" loading="lazy"></button><figcaption>Apple logo evolution: 1976 Isaac Newton, 1977–1998 rainbow, 1998 translucent, 1998–2000 monochrome, 2001–2007 aqua, current chrome and monochrome</figcaption></figure></div>
+</div>
+
+<div class="sec" id="s-practice"><h2>Practice</h2>
+<div class="cards">
+<article class="card full" id="s-bragr"><h3>Design brief: Bragr</h3>
+<p><b>Task:</b> design a logo for a cutting-edge sports prediction and bragging app. Bragr lets sports fans make picks and predictions and win "bragging rights" and prizes. The slogan will be "Pick. Post. Brag." (background only, don't put it in the logo).</p>
+<p><b>Directions:</b> use Canva or any other program to create a <b>combination</b> logo for Bragr. It must contain at least one shape. When finished, explain both your colour and shape choices.</p>
+<div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Bragr brand adjectives"><img src="img/ec8cad49.webp" alt="Bragr brand adjectives" loading="lazy"></button><figcaption>Bragr brand adjectives</figcaption></figure></div>
+<details><summary>Show Bragr's actual logo</summary><div class="g lg" style="max-width:320px"><figure><button class="pl" type="button" aria-label="Enlarge: Actual Bragr logo"><img src="img/5eda8561.webp" alt="Actual Bragr logo" loading="lazy"></button><figcaption>Actual Bragr logo</figcaption></figure></div></details></article>
+<article class="card full"><div class="think" style="background:var(--bg)"><h4>Check yourself</h4><p class="q">Why are shape choices important when creating a logo?</p><div class="g" style="max-width:240px"><figure><button class="pl" type="button" aria-label="Enlarge: Delta"><img src="img/f0d402be.webp" alt="Delta" loading="lazy"></button><figcaption>Delta</figcaption></figure></div></div></article>
+</div></div>
+</div>
+</section>
+
+<!-- ===================== FONTS ===================== -->
+<section class="view" data-v="fonts" hidden>
+<div class="band"><div class="w">
+<h1>Fonts in logos</h1>
+<p class="goal"><b>Goal:</b> understand the psychology behind font choices when creating logos and other branding materials. We subconsciously evaluate fonts.</p>
+<nav class="jump" aria-label="On this page"><a href="#f-pairs">Font traits</a><a href="#f-tester">Font tester</a><a href="#f-styles">Font styles</a><a href="#f-chart">Psychology chart</a><a href="#f-amazon">Amazon</a><a href="#f-team">Team activity</a><a href="#f-practice">Practice</a></nav>
+</div></div>
+<div class="w">
+
+<div class="sec"><div class="think"><h4>Think first</h4><p class="q">Which font is better for a fitness class, a board game and a makeup product?</p>
+<div class="g lg" style="max-width:520px"><figure class="wide"><button class="pl" type="button" aria-label="Enlarge: Font A, Font B and Font C"><img src="img/4f07a409.webp" alt="Font A, Font B and Font C" loading="lazy"></button><figcaption>Font A, Font B and Font C</figcaption></figure></div>
+<details><summary>Show the answer</summary><div class="mean"><span>Fitness class: C</span><span>Board game: A</span><span>Makeup product: B</span></div><p>We subconsciously evaluate fonts.</p></details></div></div>
+
+<div class="sec"><h2>Font choices set the mood</h2>
+<div class="cards">
+<article class="card full"><h3>Font choices</h3><p>Different font choices convey different moods and feelings:</p><div class="mean"><span>Formal vs informal</span><span>Modern vs classic</span><span>Light vs dramatic</span></div><p>Some fonts have very distinct moods, while others can convey almost any mood depending on the content and other font choices.</p>
+<div class="g lg"><figure class="wide"><button class="pl" type="button" aria-label="Enlarge: A wall of brand wordmarks: each lettering choice gives a different feel"><img src="img/e1f87255.webp" alt="A wall of brand wordmarks: each lettering choice gives a different feel" loading="lazy"></button><figcaption>A wall of brand wordmarks: each lettering choice gives a different feel</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Nike"><img src="img/8569d895.webp" alt="Nike" loading="lazy"></button><figcaption>Nike</figcaption></figure></div></article>
+</div></div>
+
+<div class="sec" id="f-pairs"><h2>Seven pairs of font traits</h2>
+<div class="cards">
+<article class="card full" id="f-light"><h3>Light vs bold</h3><div class="g lg" style="max-width:360px"><figure><button class="pl" type="button" aria-label="Enlarge: Light vs Bold"><img src="img/45c4aed4.webp" alt="Light vs Bold" loading="lazy"></button><figcaption>Light vs Bold</figcaption></figure></div><div class="pair">
+<div><span class="tag">Light</span><p>Beauty and femininity</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Apple &quot;Think different.&quot;"><img src="img/0aa82e3d.webp" alt="Apple &quot;Think different.&quot;" loading="lazy"></button><figcaption>Apple "Think different."</figcaption></figure></div></div>
+<div><span class="tag">Bold</span><p>Power and masculinity</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: FedEx"><img src="img/20d37de5.webp" alt="FedEx" loading="lazy"></button><figcaption>FedEx</figcaption></figure></div></div></div></article>
+<article class="card full" id="f-rounded"><h3>Rounded vs angular</h3><div class="g lg" style="max-width:360px"><figure><button class="pl" type="button" aria-label="Enlarge: Rounded vs Angular"><img src="img/d50f91a2.webp" alt="Rounded vs Angular" loading="lazy"></button><figcaption>Rounded vs Angular</figcaption></figure></div><div class="pair">
+<div><span class="tag">Rounded</span><p>Comfort, softness, femininity</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Spotify"><img src="img/0e438eb7.webp" alt="Spotify" loading="lazy"></button><figcaption>Spotify</figcaption></figure></div></div>
+<div><span class="tag">Angular</span><p>Formal, strong, masculine</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Calvin Klein"><img src="img/b15bf63b.webp" alt="Calvin Klein" loading="lazy"></button><figcaption>Calvin Klein</figcaption></figure></div></div></div></article>
+<article class="card full" id="f-simple"><h3>Simple vs complex</h3><div class="g lg" style="max-width:360px"><figure><button class="pl" type="button" aria-label="Enlarge: Simple vs Complex"><img src="img/c2166927.webp" alt="Simple vs Complex" loading="lazy"></button><figcaption>Simple vs Complex</figcaption></figure></div><div class="pair">
+<div><span class="tag">Simple</span><p>Directness</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: The Weather Channel"><img src="img/b6def413.webp" alt="The Weather Channel" loading="lazy"></button><figcaption>The Weather Channel</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Uber"><img src="img/ee430489.webp" alt="Uber" loading="lazy"></button><figcaption>Uber</figcaption></figure></div></div>
+<div><span class="tag">Complex</span><p>Uniqueness</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Disney"><img src="img/40367c11.webp" alt="Disney" loading="lazy"></button><figcaption>Disney</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Kellogg's"><img src="img/4b75f494.webp" alt="Kellogg's" loading="lazy"></button><figcaption>Kellogg's</figcaption></figure></div></div></div></article>
+<article class="card full" id="f-slanted"><h3>Slanted vs straight</h3><div class="g lg" style="max-width:360px"><figure><button class="pl" type="button" aria-label="Enlarge: Slanted vs Straight"><img src="img/d071baf7.webp" alt="Slanted vs Straight" loading="lazy"></button><figcaption>Slanted vs Straight</figcaption></figure></div><div class="pair">
+<div><span class="tag">Slanted</span><p>Movement</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Nike"><img src="img/7ce12ee6.webp" alt="Nike" loading="lazy"></button><figcaption>Nike</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Ford"><img src="img/7225b74b.webp" alt="Ford" loading="lazy"></button><figcaption>Ford</figcaption></figure></div></div>
+<div><span class="tag">Straight</span><p>Stability</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: America's Next Top Model"><img src="img/851e5bbe.webp" alt="America's Next Top Model" loading="lazy"></button><figcaption>America's Next Top Model</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: American Eagle Outfitters"><img src="img/6a701240.webp" alt="American Eagle Outfitters" loading="lazy"></button><figcaption>American Eagle Outfitters</figcaption></figure></div></div></div></article>
+<article class="card full" id="f-case"><h3>Lowercase vs uppercase</h3><div class="g lg" style="max-width:360px"><figure><button class="pl" type="button" aria-label="Enlarge: lowercase vs UPPERCASE"><img src="img/89128d95.webp" alt="lowercase vs UPPERCASE" loading="lazy"></button><figcaption>lowercase vs UPPERCASE</figcaption></figure></div><div class="pair">
+<div><span class="tag">Lowercase</span><p>Compassion and innovation</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: flickr"><img src="img/bb89580d.webp" alt="flickr" loading="lazy"></button><figcaption>flickr</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: eBay"><img src="img/c9bae0d1.webp" alt="eBay" loading="lazy"></button><figcaption>eBay</figcaption></figure></div></div>
+<div><span class="tag">Uppercase</span><p>Power and strength</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Vogue"><img src="img/7015e8cc.webp" alt="Vogue" loading="lazy"></button><figcaption>Vogue</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: IBM"><img src="img/4c11fad4.webp" alt="IBM" loading="lazy"></button><figcaption>IBM</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Giorgio Armani"><img src="img/34d9792f.webp" alt="Giorgio Armani" loading="lazy"></button><figcaption>Giorgio Armani</figcaption></figure></div></div></div></article>
+<article class="card full" id="f-condensed"><h3>Condensed vs extended</h3><div class="g lg" style="max-width:360px"><figure><button class="pl" type="button" aria-label="Enlarge: Condensed vs Extended"><img src="img/8618e5f1.webp" alt="Condensed vs Extended" loading="lazy"></button><figcaption>Condensed vs Extended</figcaption></figure></div><div class="pair">
+<div><span class="tag">Condensed</span><p>Precision</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: YouTube"><img src="img/8f82ae93.webp" alt="YouTube" loading="lazy"></button><figcaption>YouTube</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Zara"><img src="img/6cb27b96.webp" alt="Zara" loading="lazy"></button><figcaption>Zara</figcaption></figure></div></div>
+<div><span class="tag">Extended</span><p>Relaxation</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Uber: extended and regular wordmarks"><img src="img/e4ea2a27.webp" alt="Uber: extended and regular wordmarks" loading="lazy"></button><figcaption>Uber: extended and regular wordmarks</figcaption></figure></div></div></div></article>
+<article class="card full" id="f-short"><h3>Short vs tall</h3><div class="g lg" style="max-width:360px"><figure><button class="pl" type="button" aria-label="Enlarge: Short vs Tall"><img src="img/d0b318cd.webp" alt="Short vs Tall" loading="lazy"></button><figcaption>Short vs Tall</figcaption></figure></div><div class="pair">
+<div><span class="tag">Short</span><p>Heaviness and stability</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Swissair"><img src="img/49d8ea19.webp" alt="Swissair" loading="lazy"></button><figcaption>Swissair</figcaption></figure></div></div>
+<div><span class="tag">Tall</span><p>Lightness and luxury</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: GAP"><img src="img/a38db6d0.webp" alt="GAP" loading="lazy"></button><figcaption>GAP</figcaption></figure></div></div></div></article>
+</div></div>
+
+<div class="sec" id="f-tester"><h2>Font tester</h2>
+<p class="lead">Type a brand name to see it in each trait. Decide which version fits the brand's personality.</p>
+<div class="card full"><label for="ft" style="font-weight:700">Brand name</label><input class="f" id="ft" value="Roartek" maxlength="24" style="margin-top:6px">
+<div class="fd" id="fd"></div></div>
+</div>
+
+<div class="sec" id="f-styles"><h2>Four font styles</h2>
+<div class="cards">
+<article class="card"><h3>Serif</h3><p style="font:400 34px/1.1 'Libre Baskerville',serif">Serif</p><p>Has small lines attached to the strokes of each character.</p></article>
+<article class="card"><h3>Sans serif</h3><p style="font:600 34px/1.1 Inter,sans-serif">Sans serif</p><p>Lacks serif details; looks more modern than serif fonts.</p></article>
+<article class="card"><h3>Script</h3><p style="font:400 44px/1 'Great Vibes',cursive">Script</p><p>Based on handwriting, with very fluid letter forms.</p></article>
+<article class="card"><h3>Display</h3><p style="font:400 34px/1.1 Bungee,sans-serif">Display</p><p>Used for headlines or other words that attention needs to be drawn to.</p></article>
+<article class="card full" id="f-chart"><h3>The psychology behind type choices</h3><p>Each font type tells people how to feel. The chart groups them:</p>
+<div class="mean"><span>Serif: tradition, respectable, reliable, comfort</span><span>Sans serif: stability, objective, clean, modern</span><span>Script: elegance, affectionate, creativity</span><span>Modern: strong, progressive, stylish, chic</span><span>Display: friendly, unique, expressive, amusing</span></div>
+<div class="g lg" style="max-width:520px"><figure class="tall"><button class="pl" type="button" aria-label="Enlarge: The Psychology Behind Type Choices chart"><img src="img/9d153ed0.webp" alt="The Psychology Behind Type Choices chart" loading="lazy"></button><figcaption>The Psychology Behind Type Choices chart</figcaption></figure></div></article>
+</div></div>
+
+<div class="sec" id="f-amazon"><h2>Brand breakdown: Amazon</h2>
+<div class="card full"><p class="q">What qualities is Amazon trying to portray with its logo's font, colour and shape choices?</p><div class="g lg" style="max-width:420px"><figure><button class="pl" type="button" aria-label="Enlarge: Amazon"><img src="img/e00d9a97.webp" alt="Amazon" loading="lazy"></button><figcaption>Amazon</figcaption></figure></div>
+<details><summary>Show the breakdown</summary><div class="pair">
+<div><span class="tag">Colour</span><p>Black: bold, power<br>White: modern<br>Gold: success, winning</p></div>
+<div><span class="tag">Font</span><p>Lowercase: innovation<br>Bold: power</p></div>
+<div><span class="tag">Shape</span><p>Arrow: tells you where to look; moving forward</p></div></div></details></div>
+</div>
+
+<div class="sec" id="f-team"><h2>Team activity: analysing font choices</h2>
+<p class="lead">Using what you know about colour and font psychology, discuss the text choices for each brand. What is its brand personality? What emotions is it trying to make its audience feel? How do you know?</p>
+<div class="card full"><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: CNN"><img src="img/ac7ca96f.webp" alt="CNN" loading="lazy"></button><figcaption>CNN</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Grubhub"><img src="img/209250ab.webp" alt="Grubhub" loading="lazy"></button><figcaption>Grubhub</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Dior"><img src="img/d1b16ef7.webp" alt="Dior" loading="lazy"></button><figcaption>Dior</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: New York Jets"><img src="img/eebe9bb0.webp" alt="New York Jets" loading="lazy"></button><figcaption>New York Jets</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Reebok"><img src="img/f8f7e6d0.webp" alt="Reebok" loading="lazy"></button><figcaption>Reebok</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Honda"><img src="img/92a70a28.webp" alt="Honda" loading="lazy"></button><figcaption>Honda</figcaption></figure></div></div>
+</div>
+
+<div class="sec" id="f-practice"><h2>Practice</h2>
+<div class="cards">
+<article class="card" id="f-roartek"><h3>Design brief: Roartek</h3><p>Create a <b>combination</b> (text and image) logo for Roartek, then explain all of your colour, shape and font choices.</p><p>Roartek is a high-end, eco-friendly compression gear brand that drives performance and efficiency for MMA athletes.</p>
+<div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Roartek design style"><img src="img/374e084a.webp" alt="Roartek design style" loading="lazy"></button><figcaption>Roartek design style</figcaption></figure></div>
+<details><summary>Show Roartek's actual logo</summary><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Actual Roartek logo"><img src="img/f7493357.webp" alt="Actual Roartek logo" loading="lazy"></button><figcaption>Actual Roartek logo</figcaption></figure></div></details></article>
+<article class="card" id="f-money"><h3>Design brief: Money Manager 101</h3><p>Create a <b>combination</b> (text and image) logo for Money Manager 101, then explain all of your colour, shape and font choices.</p><p>Money Manager 101 is a web-based personal finance and money management software company.</p>
+<div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Money Manager 101 design style"><img src="img/ddf44b90.webp" alt="Money Manager 101 design style" loading="lazy"></button><figcaption>Money Manager 101 design style</figcaption></figure></div>
+<details><summary>Show Money Manager 101's actual logo</summary><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Actual Money Manager 101 logo"><img src="img/f85fc91e.webp" alt="Actual Money Manager 101 logo" loading="lazy"></button><figcaption>Actual Money Manager 101 logo</figcaption></figure></div></details></article>
+<article class="card full"><div class="think" style="background:var(--bg)"><h4>Check yourself</h4><p class="q">Why is understanding the psychology of font choices important when creating a logo for a brand?</p></div></article>
+</div></div>
+</div>
+</section>
+
+<!-- ===================== EFFECTIVE LOGOS ===================== -->
+<section class="view" data-v="logos" hidden>
+<div class="band"><div class="w">
+<h1>Effective logos</h1>
+<p class="goal"><b>Goal:</b> understand the importance of using effective design strategies when creating logos.</p>
+<nav class="jump" aria-label="On this page"><a href="#l-six">The six characteristics</a><a href="#l-cases">Breakdowns</a><a href="#l-video">Video</a><a href="#l-practice">Practice</a></nav>
+</div></div>
+<div class="w">
+
+<div class="sec"><div class="think"><h4>Think first</h4><p class="q">What is your favourite logo? Why?</p></div></div>
+
+<div class="sec" id="l-six"><h2>Effective logos are…</h2>
+<ul class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));display:grid">
+<li><b class="n">1</b><a href="#l-simple">Simple</a></li><li><b class="n">2</b><a href="#l-read">Easy to read</a></li><li><b class="n">3</b><a href="#l-color">Small colour scheme</a></li><li><b class="n">4</b><a href="#l-prop">Proportional</a></li><li><b class="n">5</b><a href="#l-industry">Work with industry traditions</a></li><li><b class="n">6</b><a href="#l-stand">Stand out</a></li>
+</ul>
+<div class="g lg" style="max-width:420px"><figure><button class="pl" type="button" aria-label="Enlarge: Apple, McDonald's and Nike"><img src="img/765b1e09.webp" alt="Apple, McDonald's and Nike" loading="lazy"></button><figcaption>Apple, McDonald's and Nike</figcaption></figure></div>
+<div class="cards">
+<article class="card" id="l-simple"><h3>1. Simple</h3><p>Simplicity is one element all effective logo designs have in common. People are drawn to clean, uncluttered logos that can be recognised at a glance. Busy, crowded logos with many intricate details, images or pictures distract the viewer.</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: McDonald's"><img src="img/9b4b9b04.webp" alt="McDonald's" loading="lazy"></button><figcaption>McDonald's</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Nike"><img src="img/2cd5e57a.webp" alt="Nike" loading="lazy"></button><figcaption>Nike</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Target"><img src="img/b5d06af0.webp" alt="Target" loading="lazy"></button><figcaption>Target</figcaption></figure></div></article>
+<article class="card" id="l-read"><h3>2. Easy to read</h3><p>An elaborate font may look classy, but what good is a logo if nobody can read it? Choose a font that is distinctive but still easy to read.</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: eBay"><img src="img/fd3fcfd3.webp" alt="eBay" loading="lazy"></button><figcaption>eBay</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Google"><img src="img/fb894efc.webp" alt="Google" loading="lazy"></button><figcaption>Google</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Coca-Cola"><img src="img/2b1cc7ba.webp" alt="Coca-Cola" loading="lazy"></button><figcaption>Coca-Cola</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: X"><img src="img/42c3698b.webp" alt="X" loading="lazy"></button><figcaption>X</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: FedEx"><img src="img/87f8d233.webp" alt="FedEx" loading="lazy"></button><figcaption>FedEx</figcaption></figure></div></article>
+<article class="card" id="l-color"><h3>3. Small colour scheme</h3><p><span class="big">80%</span><br>of the world's most widely recognised logos use only one or two colours.</p><div class="g"><figure class="wide"><button class="pl" type="button" aria-label="Enlarge: Well-known logos grouped by their main colour"><img src="img/9042d242.webp" alt="Well-known logos grouped by their main colour" loading="lazy"></button><figcaption>Well-known logos grouped by their main colour</figcaption></figure></div></article>
+<article class="card" id="l-prop"><h3>4. Proportional</h3><p>A logo should be proportional, with a width not much greater than its height: think of shapes that fit in a square or circle. It should work on anything from a business card to a billboard. Logos that are too long or too tall become hard to read when reduced or enlarged.</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Chanel"><img src="img/9d980785.webp" alt="Chanel" loading="lazy"></button><figcaption>Chanel</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: bp"><img src="img/55bffe42.webp" alt="bp" loading="lazy"></button><figcaption>bp</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Adidas"><img src="img/2a58f3b4.webp" alt="Adidas" loading="lazy"></button><figcaption>Adidas</figcaption></figure></div></article>
+<article class="card" id="l-industry"><h3>5. Works with industry traditions</h3><p>Logos in certain industries often share consistencies. Following these patterns and trends helps customers identify what you do or sell.</p><div class="g"><figure class="wide"><button class="pl" type="button" aria-label="Enlarge: Car brand logos share circles, shields and silver"><img src="img/4d0c7ae4.webp" alt="Car brand logos share circles, shields and silver" loading="lazy"></button><figcaption>Car brand logos share circles, shields and silver</figcaption></figure></div></article>
+<article class="card" id="l-stand"><h3>6. Stand out</h3><p>Design a logo that stands out from the crowd and is easily distinguishable from other corporate symbols. Brands want their logo to be original and unforgettable.</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Apple"><img src="img/be8c9cdb.webp" alt="Apple" loading="lazy"></button><figcaption>Apple</figcaption></figure></div></article>
+</div></div>
+
+<div class="sec" id="l-cases"><h2>Brand breakdowns</h2>
+<div class="think"><h4>Quick write</h4><p class="q">For each of these six logos, write what stands out most to you. Then open the breakdown.</p><div class="g" style="max-width:160px"><figure><button class="pl" type="button" aria-label="Enlarge: What stands out?"><img src="img/e0d24923.webp" alt="What stands out?" loading="lazy"></button><figcaption>What stands out?</figcaption></figure></div></div>
+<div class="cards">
+<article class="card" id="l-target"><h3>Target</h3><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Target"><img src="img/bb156025.webp" alt="Target" loading="lazy"></button><figcaption>Target</figcaption></figure></div><details><summary>Show the breakdown</summary><ul><li>An actual target shape is used.</li><li>Simplicity.</li><li>Red: passion, attention, importance.</li><li>Circle within a circle: community, trust, friendship, endurance.</li></ul></details></article>
+<article class="card" id="l-lg"><h3>LG</h3><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: LG"><img src="img/d9d0ac04.webp" alt="LG" loading="lazy"></button><figcaption>LG</figcaption></figure></div><details><summary>Show the breakdown</summary><ul><li>LG matches the slogan "Life's Good".</li><li>You can see a winking happy face.</li><li>The G is shaped like an on button.</li><li>The circle signifies friendship, community and endurance.</li><li>Simplicity.</li></ul></details></article>
+<article class="card" id="l-toyota"><h3>Toyota</h3><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Toyota"><img src="img/5d9f6057.webp" alt="Toyota" loading="lazy"></button><figcaption>Toyota</figcaption></figure></div><details><summary>Show the breakdown</summary><ul><li>Originally called Toyoda, after the company founder.</li><li>Silver: technology, professionalism, dependability, stability.</li><li>Two perpendicular ovals inside the larger oval represent the heart of the customer and the heart of the company; the overlap is their mutually beneficial relationship.</li><li>Together they form a T, and also resemble a steering wheel.</li></ul></details></article>
+<article class="card" id="l-coke"><h3>Coca-Cola</h3><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Coca-Cola"><img src="img/f6eeeb93.webp" alt="Coca-Cola" loading="lazy"></button><figcaption>Coca-Cola</figcaption></figure></div><details><summary>Show the breakdown</summary><ul><li>Cursive font: classical and fashionable, Americana; nostalgia and cross-generational appeal.</li><li>Red: powerful, excitement, energy and passion; stimulates appetite.</li></ul></details></article>
+<article class="card" id="l-nike"><h3>Nike</h3><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Nike swoosh"><img src="img/ac46c096.webp" alt="Nike swoosh" loading="lazy"></button><figcaption>Nike swoosh</figcaption></figure></div><details><summary>Show the breakdown</summary><ul><li>Named after Nike, the goddess of victory.</li><li>The swoosh mimics the goddess's wing.</li><li>The swoosh makes you feel speed, acceleration and power.</li><li>The check mark signifies "yes", a symbol of reinforcement and positivity.</li></ul></details></article>
+<article class="card" id="l-mercedes"><h3>Mercedes-Benz</h3><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Mercedes-Benz"><img src="img/955f9203.webp" alt="Mercedes-Benz" loading="lazy"></button><figcaption>Mercedes-Benz</figcaption></figure></div><details><summary>Show the breakdown</summary><ul><li>Silver: dependability, stability, hi-tech, security.</li><li>Font: thin and curved to signify elegance.</li><li>The three prongs represent air, land and sea, each a segment of the auto industry.</li></ul></details></article>
+</div></div>
+
+<div class="sec" id="l-video"><h2>Video: What makes a truly great logo</h2>
+<div class="card full"><div class="pair"><div style="background:transparent;padding:0"><figure><button class="pl" type="button" aria-label="Enlarge: Nike swoosh"><img src="img/e58f050e.webp" alt="Nike swoosh" loading="lazy"></button><figcaption>Nike swoosh</figcaption></figure></div><div style="background:transparent;padding:0"><p>As you watch, answer:</p><ol><li>According to the video, what is considered the "holy grail" logo?</li><li>What is a logo system?</li></ol><p><a href="https://www.youtube.com/watch?v=RBTiTcHm_ac">Watch on YouTube</a><br><small style="color:var(--mut)">youtube.com/watch?v=RBTiTcHm_ac</small></p></div></div></div>
+</div>
+
+<div class="sec" id="l-practice"><h2>Practice</h2>
+<p class="lead">For each brief, explain your colour, shape and font choices, and why your logo would be effective (refer to the six characteristics).</p>
+<div class="cards">
+<article class="card" id="l-transitions"><h3>Design brief: Transitions</h3><p>A global music community that connects DJs, producers, labels and industry people. The brand is 100% tied to the electronic music industry.</p><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Transitions brand adjectives"><img src="img/bed25fee.webp" alt="Transitions brand adjectives" loading="lazy"></button><figcaption>Transitions brand adjectives</figcaption></figure></div>
+<details><summary>Show Transitions' actual logo</summary><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Actual Transitions logo"><img src="img/d720ef87.webp" alt="Actual Transitions logo" loading="lazy"></button><figcaption>Actual Transitions logo</figcaption></figure></div></details></article>
+<article class="card" id="l-zsports"><h3>Design brief: Zsports</h3><p>An upcoming esports entertainment brand that will create content across multiple platforms, such as social media and online, to reach all audiences.</p><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Zsports brand adjectives"><img src="img/47d90030.webp" alt="Zsports brand adjectives" loading="lazy"></button><figcaption>Zsports brand adjectives</figcaption></figure></div>
+<details><summary>Show Zsports' actual logo</summary><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Actual Zsports logo"><img src="img/803eaafd.webp" alt="Actual Zsports logo" loading="lazy"></button><figcaption>Actual Zsports logo</figcaption></figure></div></details></article>
+<article class="card" id="l-school"><h3>Design brief: school logos</h3><p><b>Scenario:</b> you are a graphic designer hired by your school to create new logos for its clubs and sports teams. They'll be used on the website, tickets to games and events, and all official publications for each organisation.</p><p><b>Task:</b> create three logos: one for your school, one for a club and one for a sports team. Explain each design and why it is effective.</p><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Designing on a laptop"><img src="img/f5f9a1e2.webp" alt="Designing on a laptop" loading="lazy"></button><figcaption>Designing on a laptop</figcaption></figure></div></article>
+<article class="card full"><div class="think" style="background:var(--bg)"><h4>Check yourself</h4><p class="q">Why is it important to use effective design strategies when creating logos?</p></div></article>
+</div></div>
+</div>
+</section>
+
+<!-- ===================== SLOGANS & TAGLINES ===================== -->
+<section class="view" data-v="slogans" hidden>
+<div class="band"><div class="w">
+<h1>Slogans and taglines</h1>
+<p class="goal"><b>Goal:</b> describe what a slogan and a tagline are. A slogan is like a verbal logo.</p>
+<nav class="jump" aria-label="On this page"><a href="#t-def">Definitions</a><a href="#t-vs">Slogan vs tagline</a><a href="#t-ex">Examples</a><a href="#t-great">What makes them great</a><a href="#t-why">Why they matter</a><a href="#t-practice">Practice</a></nav>
+</div></div>
+<div class="w">
+
+<div class="sec"><div class="think"><h4>Think first</h4><p class="q">Write down a memorable slogan or tagline you've seen recently. Why did it stick with you: the wording, the humour, the emotion, or something else?</p>
+<div class="pair" style="margin-top:10px"><div><p><b>How many can you identify?</b> Test your knowledge of slogans and taglines on Kahoot.</p><p><a href="https://create.kahoot.it/share/slogans-kahoot/a7a2f226-11f0-4b76-b9a4-256aec7f0b49">Open the Slogans Kahoot</a><br><small style="color:var(--mut)">Join a live game at kahoot.it</small></p></div><div><figure><button class="pl" type="button" aria-label="Enlarge: Tesco, Pizza Hut, Apple, McDonald's, Nike, got milk?, American Express, AT&amp;T"><img src="img/958c98cb.webp" alt="Tesco, Pizza Hut, Apple, McDonald's, Nike, got milk?, American Express, AT&amp;T" loading="lazy"></button><figcaption>Tesco, Pizza Hut, Apple, McDonald's, Nike, got milk?, American Express, AT&amp;T</figcaption></figure></div></div></div></div>
+
+<div class="sec" id="t-def"><h2>Definitions</h2>
+<div class="cards">
+<article class="card" id="t-slogan"><h3>Slogan</h3><p>Like a <b>verbal logo</b>: a short phrase designed to be easily remembered and convey the essence of the brand's promise to customers.</p><p>A slogan encompasses a company's mission, what it stands for, and even how it's helping customers. A memorable slogan helps people recall and identify your brand. Slogans can be longer than taglines.</p><p>McDonald's "I'm lovin' it" is simple, memorable and communicates a positive feeling about its products.</p>
+<div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: McDonald's: &quot;i'm lovin' it&quot;"><img src="img/4d2ec91b.webp" alt="McDonald's: &quot;i'm lovin' it&quot;" loading="lazy"></button><figcaption>McDonald's: "i'm lovin' it"</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Acura: &quot;Less talk. More drive.&quot;"><img src="img/10a60d2f.webp" alt="Acura: &quot;Less talk. More drive.&quot;" loading="lazy"></button><figcaption>Acura: "Less talk. More drive."</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Pepsi: &quot;That's what I like&quot;"><img src="img/b9dc3ac6.webp" alt="Pepsi: &quot;That's what I like&quot;" loading="lazy"></button><figcaption>Pepsi: "That's what I like"</figcaption></figure></div></article>
+<article class="card" id="t-tagline"><h3>Tagline</h3><p>A catchy phrase that evokes an image of a brand in the minds of customers.</p><p>Taglines often sit next to the company's logo on official advertisements, and focus more on brand awareness than slogans do. They let people make associations: when you hear the tagline, you automatically think of the brand.</p>
+<div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: KFC: &quot;It's finger lickin' good&quot;"><img src="img/f423feb0.webp" alt="KFC: &quot;It's finger lickin' good&quot;" loading="lazy"></button><figcaption>KFC: "It's finger lickin' good"</figcaption></figure></div></article>
+</div></div>
+
+<div class="sec" id="t-vs"><h2>Slogans vs taglines</h2>
+<p class="lead">Both are marketing tools, but they are distinct. <b>Slogans</b> promote a company's product campaign. <b>Taglines</b> promote the company itself.</p>
+<div class="card full" style="margin-top:14px"><table class="stack"><thead><tr><th>Brand</th><th>Tagline (the company)</th><th>Slogan (a campaign)</th></tr></thead><tbody>
+<tr><td>Apple</td><td>"Think different"</td><td>"This changes everything" (first-generation iPhone)</td></tr>
+<tr><td>Oreo</td><td>"Only Oreo"</td><td>"Twist, lick, dunk" or "Stay playful"</td></tr>
+<tr><td>Nike</td><td>"Just Do It"</td><td>"Until we all win"</td></tr>
+</tbody></table>
+<div class="g" id="t-ex" style="margin-top:14px"><figure><button class="pl" type="button" aria-label="Enlarge: Adidas campaign: &quot;Together, impossible is nothing&quot;"><img src="img/ed6f9a87.webp" alt="Adidas campaign: &quot;Together, impossible is nothing&quot;" loading="lazy"></button><figcaption>Adidas campaign: "Together, impossible is nothing"</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Walt Disney World"><img src="img/0426ed3d.webp" alt="Walt Disney World" loading="lazy"></button><figcaption>Walt Disney World</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Apple: &quot;Think different.&quot;"><img src="img/92110897.webp" alt="Apple: &quot;Think different.&quot;" loading="lazy"></button><figcaption>Apple: "Think different."</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Oreo: &quot;Twist, lick, dunk&quot;"><img src="img/3ff9ad92.webp" alt="Oreo: &quot;Twist, lick, dunk&quot;" loading="lazy"></button><figcaption>Oreo: "Twist, lick, dunk"</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Nike: &quot;Until we all win&quot;"><img src="img/0b2818d2.webp" alt="Nike: &quot;Until we all win&quot;" loading="lazy"></button><figcaption>Nike: "Until we all win"</figcaption></figure></div></div>
+</div>
+
+<div class="sec" id="t-great"><h2>What makes a slogan or tagline great</h2>
+<div class="think"><h4>Video: The power of advertising slogans</h4><p>Watch, then answer: according to the video, what makes a slogan or tagline great?</p><p><a href="https://youtu.be/QTl6xUFxyOY">Watch on YouTube</a> <small style="color:var(--mut)">youtu.be/QTl6xUFxyOY</small></p><div class="g lg" style="max-width:340px"><figure><button class="pl" type="button" aria-label="Enlarge: &quot;That's the power of a good tagline&quot;"><img src="img/c3f985c0.webp" alt="&quot;That's the power of a good tagline&quot;" loading="lazy"></button><figcaption>"That's the power of a good tagline"</figcaption></figure></div></div>
+<div class="cards">
+<article class="card" id="t-memorable"><h3>1. Memorable</h3><p>Is it quickly recognisable? Will people only need a second or two to think about it? A brief but strong few words go a long way in ads, videos, posters, business cards, swag and more.</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: GEICO: &quot;15 minutes could save you 15%.&quot;"><img src="img/41fe32b9.webp" alt="GEICO: &quot;15 minutes could save you 15%.&quot;" loading="lazy"></button><figcaption>GEICO: "15 minutes could save you 15%."</figcaption></figure></div></article>
+<article class="card" id="t-benefit"><h3>2. Include a key benefit</h3><p>"Sell the sizzle, not the steak" means sell the benefits, not the features. A great slogan makes a company or product's benefits clear.</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Walmart: &quot;Save money. Live better.&quot;"><img src="img/56533075.webp" alt="Walmart: &quot;Save money. Live better.&quot;" loading="lazy"></button><figcaption>Walmart: "Save money. Live better."</figcaption></figure></div></article>
+<article class="card" id="t-diff"><h3>3. Differentiate the brand</h3><p>What is it about a product or brand that sets it apart from its competitors?</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Bounty: &quot;The Quicker Picker Upper&quot;"><img src="img/1ed8d21b.webp" alt="Bounty: &quot;The Quicker Picker Upper&quot;" loading="lazy"></button><figcaption>Bounty: "The Quicker Picker Upper"</figcaption></figure></div></article>
+<article class="card" id="t-positive"><h3>4. Impart positive feelings</h3><p>The best taglines use upbeat words. Reese's "Two great tastes that taste great together" leaves a good impression; Lea &amp; Perrins' "Steak sauce only a cow could hate" uses negative words.</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Coca-Cola: &quot;open happiness&quot;"><img src="img/7dd46432.webp" alt="Coca-Cola: &quot;open happiness&quot;" loading="lazy"></button><figcaption>Coca-Cola: "open happiness"</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Coca-Cola: &quot;open happiness&quot;"><img src="img/d99b3db8.webp" alt="Coca-Cola: &quot;open happiness&quot;" loading="lazy"></button><figcaption>Coca-Cola: "open happiness"</figcaption></figure></div></article>
+</div></div>
+
+<div class="sec" id="t-why"><h2>Why slogans and taglines matter to a brand</h2>
+<div class="cards">
+<article class="card" id="t-aware"><h3>1. Brand awareness</h3><p>A catchy, attractive slogan can become the personality of a brand. Used well, it expands brand awareness and can make people trust the brand.</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Nike: &quot;Just do it.&quot;"><img src="img/56183e08.webp" alt="Nike: &quot;Just do it.&quot;" loading="lazy"></button><figcaption>Nike: "Just do it."</figcaption></figure></div></article>
+<article class="card" id="t-obj"><h3>2. Expose the brand's objectives</h3><p>An effective slogan tells people what a brand really wants, other than profit. It could be patriotic, emotional or religious. When a slogan exposes the objective, consumers can connect with the brand in a unique way.</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Apple: &quot;Think different.&quot;"><img src="img/8bee44dc.webp" alt="Apple: &quot;Think different.&quot;" loading="lazy"></button><figcaption>Apple: "Think different."</figcaption></figure></div></article>
+<article class="card" id="t-diff2"><h3>3. Differentiate your brand</h3><p>Catchy taglines and attention-grabbing slogans set a brand apart. When people shop, they're reminded of the brand and are more likely to choose it.</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: McDonald's: &quot;i'm lovin' it&quot;"><img src="img/4b2c7f1c.webp" alt="McDonald's: &quot;i'm lovin' it&quot;" loading="lazy"></button><figcaption>McDonald's: "i'm lovin' it"</figcaption></figure></div></article>
+<article class="card" id="t-target"><h3>4. Send a targeted message</h3><p>Companies can send any message about their brand. For teens, a brand wants to seem young, hip and modern. For more mature adults, it wants to seem honest, with strong core values.</p><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: BMW: &quot;The Ultimate Driving Machine&quot;"><img src="img/5108364f.webp" alt="BMW: &quot;The Ultimate Driving Machine&quot;" loading="lazy"></button><figcaption>BMW: "The Ultimate Driving Machine"</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: FedEx: &quot;The World On Time.&quot;"><img src="img/a0c48618.webp" alt="FedEx: &quot;The World On Time.&quot;" loading="lazy"></button><figcaption>FedEx: "The World On Time."</figcaption></figure></div></article>
+</div></div>
+
+<div class="sec" id="t-practice"><h2>Practice</h2>
+<div class="cards">
+<article class="card" id="t-jdi"><h3>Activity: Just Do… What?!</h3><p>Using the internet, research the story behind how Nike came up with the tagline "Just Do It." Then write a brief summary of what you found.</p><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Nike: &quot;Just do it.&quot;"><img src="img/977fe5cc.webp" alt="Nike: &quot;Just do it.&quot;" loading="lazy"></button><figcaption>Nike: "Just do it."</figcaption></figure></div></article>
+<article class="card"><div class="think" style="background:var(--bg)"><h4>Check yourself</h4><p class="q">Why are slogans and taglines important for a brand?</p><div class="g" style="max-width:240px"><figure><button class="pl" type="button" aria-label="Enlarge: Dunkin': &quot;America runs on Dunkin'&quot;"><img src="img/3ae94d05.webp" alt="Dunkin': &quot;America runs on Dunkin'&quot;" loading="lazy"></button><figcaption>Dunkin': "America runs on Dunkin'"</figcaption></figure></div><details><summary>Show the four reasons</summary><div class="mean"><span>Brand awareness</span><span>Expose the brand's objective</span><span>Differentiate your brand</span><span>Send targeted messages</span></div></details></div></article>
+</div></div>
+</div>
+</section>
+
+<!-- ===================== EFFECTIVE SLOGANS ===================== -->
+<section class="view" data-v="effective-slogans" hidden>
+<div class="band"><div class="w">
+<h1>Effective slogans and taglines</h1>
+<p class="goal"><b>Goal:</b> understand what makes a slogan or tagline effective. Good slogans are catchy, evocative, and reinforce the brand's identity and the main reasons to buy or engage with it.</p>
+<nav class="jump" aria-label="On this page"><a href="#e-six">Six principles</a><a href="#e-checker">Slogan checker</a><a href="#e-ua">Under Armour</a><a href="#e-bad">Ineffective slogans</a><a href="#e-adidas">Adidas timeline</a><a href="#e-practice">Practice</a></nav>
+</div></div>
+<div class="w">
+
+<div class="sec"><div class="think"><h4>Think first</h4><p class="q">What makes these slogans effective?</p>
+<div class="g lg" style="max-width:560px"><figure class="wide"><button class="pl" type="button" aria-label="Enlarge: Walmart, Nike, Coca-Cola, FedEx, Disneyland, Kodak, McDonald's, BMW, Allstate"><img src="img/20e97e2b.webp" alt="Walmart, Nike, Coca-Cola, FedEx, Disneyland, Kodak, McDonald's, BMW, Allstate" loading="lazy"></button><figcaption>Walmart, Nike, Coca-Cola, FedEx, Disneyland, Kodak, McDonald's, BMW, Allstate</figcaption></figure></div>
+<details><summary>Show the answer</summary><p>They sum up a brand's message in a few memorable words. Good slogans are catchy, evocative, and reinforce the brand's identity.</p></details></div></div>
+
+<div class="sec"><h2>Slogans that come to mind</h2>
+<div class="card full"><div class="mean"><span>Just Do It</span><span>I'm Lovin' It</span><span>Finger Lickin' Good</span><span>Melts in Your Mouth, Not in Your Hand</span><span>Because You're Worth It</span><span>What's in Your Wallet?</span><span>They're GRRREAT!</span></div>
+<div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Apple: &quot;Think different.&quot;"><img src="img/ef45d327.webp" alt="Apple: &quot;Think different.&quot;" loading="lazy"></button><figcaption>Apple: "Think different."</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: M&amp;M's"><img src="img/ba09118e.webp" alt="M&amp;M's" loading="lazy"></button><figcaption>M&amp;M's</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Kellogg's Frosted Flakes"><img src="img/cd0b1884.webp" alt="Kellogg's Frosted Flakes" loading="lazy"></button><figcaption>Kellogg's Frosted Flakes</figcaption></figure></div></div></div>
+
+<div class="sec" id="e-six"><h2>Six principles of an effective slogan</h2>
+<div class="cards">
+<article class="card" id="e-short"><h3>1. Keep it short and simple</h3><p>Try to limit your slogan to <b>8 words</b>.</p>
+<blockquote>"What happens in Vegas, stays in Vegas"<small>not "Whatever you do while you're in Las Vegas, stays in Las Vegas" (2003–2020). New slogan: "What happens here, only happens here."</small></blockquote>
+<blockquote>"Maybe she's born with it. Maybe it's Maybelline."<small>not "Maybe she was born with what she has. Or maybe what she has is because of Maybelline."</small></blockquote>
+<div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Maybelline ad"><img src="img/73fc48dc.webp" alt="Maybelline ad" loading="lazy"></button><figcaption>Maybelline ad</figcaption></figure></div></article>
+<article class="card" id="e-consistent"><h3>2. Be consistent</h3><p>Make sure your slogan complements your existing logo, company name and image.</p><blockquote>"Imagination at Work"<small>General Electric: celebrates human imagination and innovation, for products from lightbulbs to CT scanners</small></blockquote><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: General Electric"><img src="img/2d369980.webp" alt="General Electric" loading="lazy"></button><figcaption>General Electric</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Lightbulb"><img src="img/d8946516.webp" alt="Lightbulb" loading="lazy"></button><figcaption>Lightbulb</figcaption></figure></div></article>
+<article class="card" id="e-different"><h3>3. Focus on what makes you different</h3><p>Figure out what makes your company different, and use it. Does your dental practice cater to people with anxiety? Does your delivery business use electric cars?</p><blockquote>"We Cater to Cowards"<small>Cross Oak Family Dentistry</small></blockquote><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: &quot;Dentist for chickens&quot;"><img src="img/67bfe0a7.webp" alt="&quot;Dentist for chickens&quot;" loading="lazy"></button><figcaption>"Dentist for chickens"</figcaption></figure></div></article>
+<article class="card" id="e-timeless"><h3>4. Make it timeless</h3><p>Your business will change with the times, but your slogan should last. Use wording that stands the test of time. <b>Avoid references to technology, and the phrase "the only".</b></p><blockquote>"Can You Hear Me Now?"<small>Verizon: it was only a matter of time before technology made all calls clear. New slogan: "That's Powerful"</small></blockquote><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Verizon"><img src="img/9a26b102.webp" alt="Verizon" loading="lazy"></button><figcaption>Verizon</figcaption></figure></div></article>
+<article class="card" id="e-alone"><h3>5. Ensure it can stand alone</h3><p>Your slogan shouldn't be a mystery. It should tell your audience what your business is without any additional information.</p><blockquote>"The Best Place for Cartoons"<small>Cartoon Network</small></blockquote><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Cartoon Network"><img src="img/db600a0d.webp" alt="Cartoon Network" loading="lazy"></button><figcaption>Cartoon Network</figcaption></figure></div></article>
+<article class="card" id="e-market"><h3>6. Consider your target market</h3><p>If you do business internationally, translating your slogan into another language can significantly change its meaning.</p><blockquote>"Finger Lickin' Good"<small>KFC. In China (Mandarin) it became "Eat Your Fingers Off"</small></blockquote><div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: KFC"><img src="img/185c73e4.webp" alt="KFC" loading="lazy"></button><figcaption>KFC</figcaption></figure></div></article>
+</div></div>
+
+<div class="sec" id="e-checker"><h2>Slogan checker</h2>
+<p class="lead">Type a slogan to check it against the rules you can count, then tick off the principles that need your judgement.</p>
+<div class="card full">
+<label for="sl" style="font-weight:700">Your slogan</label>
+<input class="f" id="sl" value="Pick. Post. Brag." maxlength="140" style="margin-top:6px">
+<div class="pair" style="margin-top:14px">
+<div><h4>Automatic checks</h4><ul class="chk" id="auto"></ul></div>
+<div><h4>Your judgement</h4><ul class="chk" id="manual"></ul><p id="score" style="font-weight:800;margin:6px 0 0"></p></div>
+</div></div>
+</div>
+
+<div class="sec" id="e-ua"><h2>Quick share: Under Armour</h2>
+<div class="card full"><div class="pair"><div style="background:transparent;padding:0"><figure><button class="pl" type="button" aria-label="Enlarge: Under Armour"><img src="img/babe187e.webp" alt="Under Armour" loading="lazy"></button><figcaption>Under Armour</figcaption></figure></div><div style="background:transparent;padding:0"><p class="q">What are your thoughts on Under Armour's slogan, "Protect This House"?</p><p><a href="https://youtu.be/KBU8WvJFPdM">Watch the video</a> <small style="color:var(--mut)">youtu.be/KBU8WvJFPdM</small></p>
+<blockquote style="font-size:17px;font-weight:600;font-family:Inter,sans-serif">"It was never a matter of if we would bring back Protect This House, it was when and how. Its significance to Under Armour's heritage and brand legacy, and sports in general, makes it the perfect brand platform to take UA into this next chapter. But its revival isn't about repeating the past. Today's athletes and their motivations differ greatly from those who occupied locker rooms 20 years ago and we want to celebrate that."<small>Kevin Plank, Under Armour founder, executive chairman and brand chief</small></blockquote></div></div></div>
+</div>
+
+<div class="sec" id="e-bad"><h2>Ineffective slogans</h2>
+<div class="cards">
+<article class="card"><blockquote>"Good Luck"<small>Uzbekistan Airways</small></blockquote><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Uzbekistan Airways &quot;Good Luck&quot; billboard"><img src="img/cc9d3242.webp" alt="Uzbekistan Airways &quot;Good Luck&quot; billboard" loading="lazy"></button><figcaption>Uzbekistan Airways "Good Luck" billboard</figcaption></figure></div></article>
+<article class="card"><blockquote>"Impossible is nothing"<small>Adidas</small></blockquote><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Adidas &quot;Impossible is nothing&quot;"><img src="img/40ee0dda.webp" alt="Adidas &quot;Impossible is nothing&quot;" loading="lazy"></button><figcaption>Adidas "Impossible is nothing"</figcaption></figure></div></article>
+<article class="card"><blockquote>"Always in Beta"<small>New Balance</small></blockquote><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: New Balance"><img src="img/2854eddd.webp" alt="New Balance" loading="lazy"></button><figcaption>New Balance</figcaption></figure></div></article>
+<article class="card"><blockquote>"Food for the Fun of It"<small>Frito-Lay</small></blockquote><div class="g lg"><figure><button class="pl" type="button" aria-label="Enlarge: Frito-Lay &quot;food for the fun of it&quot;"><img src="img/034acc3b.webp" alt="Frito-Lay &quot;food for the fun of it&quot;" loading="lazy"></button><figcaption>Frito-Lay "food for the fun of it"</figcaption></figure></div></article>
+</div></div>
+
+<div class="sec" id="e-adidas"><h2>Adidas slogans over time</h2>
+<p class="lead">Adidas's taglines and slogans have changed to reflect the brand's emphasis on innovation, advancement and pushing limits in the sports and fashion industries.</p>
+<div class="tl" style="margin-top:16px">
+<div><span class="yr">2005</span><h4>"Impossible is Nothing"</h4></div>
+<div><span class="yr">2011</span><h4>"Adidas is all in"</h4></div>
+<div><span class="yr">2013</span><h4>"Adidas is the new fitness"</h4></div>
+<div><span class="yr">2016</span><h4>"Adidas is here to create"</h4></div>
+<div><span class="yr">2019</span><h4>"Creating the New"</h4></div>
+</div>
+<div class="g" style="max-width:220px;margin-top:12px"><figure><button class="pl" type="button" aria-label="Enlarge: Adidas"><img src="img/b7be1e7c.webp" alt="Adidas" loading="lazy"></button><figcaption>Adidas</figcaption></figure></div>
+</div>
+
+<div class="sec" id="e-practice"><h2>Practice</h2>
+<div class="cards">
+<article class="card full" id="e-activity"><h3>Activity: creating effective slogans</h3><p>Using the six principles, create a new slogan for Adidas, Frito-Lay, New Balance and Uzbekistan Airways. Then explain why each slogan would be effective. Try each one in the <a href="#e-checker">slogan checker</a>.</p>
+<div class="g"><figure><button class="pl" type="button" aria-label="Enlarge: Uzbekistan Airways"><img src="img/7002dcd2.webp" alt="Uzbekistan Airways" loading="lazy"></button><figcaption>Uzbekistan Airways</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: New Balance"><img src="img/fed196d1.webp" alt="New Balance" loading="lazy"></button><figcaption>New Balance</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Frito-Lay"><img src="img/fd4bb517.webp" alt="Frito-Lay" loading="lazy"></button><figcaption>Frito-Lay</figcaption></figure><figure><button class="pl" type="button" aria-label="Enlarge: Adidas"><img src="img/b7be1e7c.webp" alt="Adidas" loading="lazy"></button><figcaption>Adidas</figcaption></figure></div></article>
+<article class="card full"><div class="think" style="background:var(--bg)"><h4>Check yourself</h4><p class="q">What qualities make a slogan or tagline effective?</p><div class="g" style="max-width:300px"><figure><button class="pl" type="button" aria-label="Enlarge: Skittles"><img src="img/8d745e45.webp" alt="Skittles" loading="lazy"></button><figcaption>Skittles</figcaption></figure></div></div></article>
+</div></div>
+</div>
+</section>
+</main>
+
+<footer><div class="w"><p>Branding reference, built from the unit's lessons: Shapes in Logos, Fonts in Logos, Effective Logos, Slogans and Taglines, and Effective Slogans and Taglines. Logos and slogans belong to their brands and are shown for study.</p><p><a href="#home">Back to home</a></p></div></footer>
+
+<dialog id="dlg"><button class="x" type="button" aria-label="Close">×</button><img id="dimg" alt=""><p id="dcap"></p></dialog>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const names={home:'Home',shapes:'Shapes',fonts:'Fonts',logos:'Effective logos',slogans:'Slogans & taglines','effective-slogans':'Effective slogans'};
+
+/* routing */
+const viewOf=id=>{const el=document.getElementById(id);return el?el.closest('.view'):null};
+function route(){
+  const h=decodeURIComponent(location.hash.slice(1))||'home';
+  let v=names[h]?h:null,target=null;
+  if(!v){const vw=viewOf(h);if(vw){v=vw.dataset.v;target=document.getElementById(h)}else v='home'}
+  $('#q').value='';
+  $$('.view').forEach(s=>s.hidden=s.dataset.v!==v);
+  $$('nav.tabs a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+v));
+  if(target){requestAnimationFrame(()=>{target.scrollIntoView({block:'start'});if(target.classList.contains('card')){target.classList.remove('flash');void target.offsetWidth;target.classList.add('flash')}})}
+  else window.scrollTo(0,0);
+  const t=document.querySelector('nav.tabs a[aria-current]');if(t)t.scrollIntoView({block:'nearest',inline:'nearest'});
+}
+addEventListener('hashchange',route);
+
+/* lightbox */
+const dlg=$('#dlg');
+document.addEventListener('click',e=>{const b=e.target.closest('.pl');if(!b||b.closest('.area'))return;const img=b.querySelector('img');$('#dimg').src=img.src;$('#dimg').alt=img.alt;$('#dcap').textContent=img.alt;dlg.showModal()});
+dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.closest('.x'))dlg.close()});
+
+/* meaning lookup */
+const L=[
+['Red','Colour','Passion, attention, importance','Target','l-target'],
+['Red','Colour','Powerful, excitement, energy, passion; stimulates appetite','Coca-Cola','l-coke'],
+['Black','Colour','Bold, power, mysterious, exclusivity','Adidas, Amazon','f-amazon'],
+['White','Colour','Modern, clean, simple','Adidas, Starbucks, Amazon','s-starbucks'],
+['Silver','Colour','Technology, professionalism, dependability, stability','Toyota','l-toyota'],
+['Silver','Colour','Dependability, stability, hi-tech, security','Mercedes-Benz','l-mercedes'],
+['Silver','Colour','Technologically advanced, luxury, exclusivity','Apple','s-applecase'],
+['Green','Colour','Nature, wealth, growth','Starbucks','s-starbucks'],
+['Gold','Colour','Success, winning','Amazon','f-amazon'],
+['Square','Shape','Power, stability, intelligence; more intimidating than round shapes; the most common logo shape','Microsoft, H&R Block','s-square'],
+['Triangle','Shape','Strength, conflict, speed; aggressive and masculine. Also motion, speed and change','Delta, Adidas','s-triangle'],
+['Triangle, point up','Shape','Change and tension','Delta, Mitsubishi','s-triangle'],
+['Triangle, point down','Shape','Instability','Guess, Prada','s-triangle'],
+['Circle','Shape','Unity, security, protection, continuity; friendly, inviting, harmless','Pepsi, Starbucks','s-circle'],
+['Multiple circles','Shape','Community, love, support, infinity','Olympics, Audi','s-circle'],
+['Circle within a circle','Shape','Community, trust, friendship, endurance','Target','l-target'],
+['Vertical lines','Shape','Masculinity, aggression, dominance, courage; guide the eye','Cisco, SoundCloud','s-vertical'],
+['Horizontal lines','Shape','Calmness and tranquility','IBM, AT&T','s-horizontal'],
+['Abstract shapes','Shape','Surprise and capture attention with their uniqueness','Jumpstart','s-abstract'],
+['Organic shapes','Shape','Natural or earth-oriented qualities','Firefox, WWF','s-organic'],
+['Flowers','Shape','Hope, tranquility, femininity','Organic shapes','s-organic'],
+['Rocks, trees','Shape','A sense of grounding','Organic shapes','s-organic'],
+['Water shapes','Shape','Dynamism, fluidity, purification, change','Organic shapes','s-organic'],
+['Air shapes','Shape','Life, knowledge, imagination, harmony, creativity','Organic shapes','s-organic'],
+['Fire shapes','Shape','Passion, energy, inspiration, strength','Organic shapes','s-organic'],
+['Arrow','Shape','Tells you where to look; moving forward','Amazon','f-amazon'],
+['Light','Font trait','Beauty and femininity','Apple "Think different."','f-light'],
+['Bold','Font trait','Power and masculinity','FedEx, Amazon','f-light'],
+['Rounded','Font trait','Comfort, softness, femininity','Spotify','f-rounded'],
+['Angular','Font trait','Formal, strong, masculine','Calvin Klein','f-rounded'],
+['Simple','Font trait','Directness','Uber, The Weather Channel','f-simple'],
+['Complex','Font trait','Uniqueness','Disney, Kellogg\'s','f-simple'],
+['Slanted','Font trait','Movement','Nike, Ford','f-slanted'],
+['Straight','Font trait','Stability','American Eagle','f-slanted'],
+['Lowercase','Font trait','Compassion and innovation','eBay, flickr, Amazon','f-case'],
+['Uppercase','Font trait','Power and strength','Vogue, IBM','f-case'],
+['Condensed','Font trait','Precision','YouTube, Zara','f-condensed'],
+['Extended','Font trait','Relaxation','Uber','f-condensed'],
+['Short','Font trait','Heaviness and stability','Swissair','f-short'],
+['Tall','Font trait','Lightness and luxury','GAP','f-short'],
+['Cursive','Font trait','Classical, fashionable, Americana; nostalgia, cross-generational appeal','Coca-Cola','l-coke'],
+['Thin and curved','Font trait','Elegance','Mercedes-Benz','l-mercedes'],
+['Serif','Font style','Small lines on the strokes. Tradition, respectable, reliable, comfort','Psychology chart','f-styles'],
+['Sans serif','Font style','No serifs, more modern. Stability, objective, clean, modern','Psychology chart','f-styles'],
+['Script','Font style','Based on handwriting. Elegance, affectionate, creativity','Psychology chart','f-styles'],
+['Display','Font style','For headlines. Friendly, unique, expressive, amusing','Psychology chart','f-styles']
+];
+const kinds=['All','Colour','Shape','Font trait','Font style'];let kind='All';
+const lkf=$('#lkf');
+function drawL(){
+  lkf.innerHTML=kinds.map(k=>`<button type="button" aria-pressed="${k===kind}" data-k="${esc(k)}">${esc(k==='All'?'All':k+'s')}</button>`).join('');
+  $('#lk tbody').innerHTML=L.filter(r=>kind==='All'||r[1]===kind).map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td><a href="#${r[4]}">${esc(r[3])}</a></td></tr>`).join('');
+}
+lkf.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;kind=b.dataset.k;drawL()});
+drawL();
+
+/* search */
+const idx=$$('.view:not([data-v=search]) [id]').filter(el=>el.matches('.card,.sec')).map(el=>({id:el.id,v:el.closest('.view').dataset.v,title:(el.querySelector('h3,h2,blockquote')||el).textContent.trim(),text:el.textContent.replace(/\s+/g,' ').trim()+' '+[...el.querySelectorAll('img')].map(i=>i.alt).join(' ')}));
+L.forEach(r=>idx.push({id:r[4],v:viewOf(r[4])?.dataset.v||'home',title:r[0]+' ('+r[1].toLowerCase()+')',text:r.join(' ')}));
+function snip(t,q){const i=t.toLowerCase().indexOf(q);if(i<0)return esc(t.slice(0,140))+'…';const a=Math.max(0,i-60);return(a?'…':'')+esc(t.slice(a,i))+'<mark>'+esc(t.slice(i,i+q.length))+'</mark>'+esc(t.slice(i+q.length,i+q.length+90))+'…'}
+$('#q').addEventListener('input',e=>{
+  const q=e.target.value.trim().toLowerCase();
+  if(!q){route();return}
+  const words=q.split(/\s+/);
+  const hits=idx.filter(x=>{const t=(x.title+' '+x.text).toLowerCase();return words.every(w=>t.includes(w))})
+    .sort((a,b)=>(b.title.toLowerCase().includes(q))-(a.title.toLowerCase().includes(q)));
+  $$('.view').forEach(s=>s.hidden=s.dataset.v!=='search');
+  $$('nav.tabs a').forEach(a=>a.removeAttribute('aria-current'));
+  $('#sh').textContent='Results for "'+e.target.value.trim()+'"';
+  $('#sc').textContent=hits.length?hits.length+' place'+(hits.length>1?'s':'')+' in the reference mention this.':'Nothing found. Try a brand, a shape, a colour or a word like "serif".';
+  $('#res').innerHTML=hits.slice(0,40).map(x=>`<a href="#${x.id}"><small>${esc(names[x.v]||'')}</small><b>${esc(x.title)}</b><br><span>${snip(x.text,words[0])}</span></a>`).join('');
+});
+$('#res').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();route()}});
+
+/* font tester */
+const FD=[
+['Light','beauty, femininity',"font-family:Archivo;font-weight:150"],
+['Bold','power, masculinity',"font-family:Archivo;font-weight:900"],
+['Rounded','comfort, softness',"font-family:Nunito,sans-serif;font-weight:800"],
+['Angular','formal, strong',"font-family:Cinzel,serif;font-weight:600"],
+['Simple','directness',"font-family:Inter,sans-serif;font-weight:600"],
+['Complex','uniqueness',"font-family:'Great Vibes',cursive;font-size:44px"],
+['Slanted','movement',"font-family:Archivo;font-weight:800;font-style:italic"],
+['Straight','stability',"font-family:Archivo;font-weight:700"],
+['Lowercase','compassion, innovation',"font-family:Archivo;font-weight:700;text-transform:lowercase"],
+['Uppercase','power, strength',"font-family:Archivo;font-weight:700;text-transform:uppercase"],
+['Condensed','precision',"font-family:Archivo;font-weight:700;font-stretch:62%"],
+['Extended','relaxation',"font-family:Archivo;font-weight:500;font-stretch:125%;letter-spacing:.06em"],
+['Short','heaviness, stability',"font-family:Archivo;font-weight:900;font-stretch:125%;transform:scaleY(.8);transform-origin:left bottom"],
+['Tall','lightness, luxury',"font-family:Archivo;font-weight:300;font-stretch:62%;transform:scaleY(1.3);transform-origin:left bottom;letter-spacing:.04em"]
+];
+function drawF(){const t=esc($('#ft').value||'Brand');$('#fd').innerHTML=FD.map(f=>`<div><div class="s" style="${f[2]}">${t}</div><small><b>${f[0]}</b>: ${f[1]}</small></div>`).join('')}
+$('#ft').addEventListener('input',drawF);drawF();
+
+/* slogan checker */
+const P=['Short and simple','Consistent with the logo, name and image','Focuses on what makes the brand different','Timeless','Can stand alone','Fits the target market'];
+const ticks=new Set();
+$('#manual').innerHTML=P.map((p,i)=>`<li><input type="checkbox" id="p${i}" style="width:22px;height:22px;margin:0"><label for="p${i}">${p}</label></li>`).join('');
+function check(){
+  const s=$('#sl').value.trim(),w=s?s.split(/\s+/).filter(x=>/\w/.test(x)).length:0,lw=s.toLowerCase();
+  const tech=/\b(phone|cell|wifi|wi-fi|internet|online|app|digital|5g|4g|signal|computer|dvd|cd|email|download|streaming)\b/.test(lw);
+  const rows=[[w>0&&w<=8,`${w} word${w===1?'':'s'}: ${w<=8?'within':'over'} the 8-word limit`],[!/\bthe only\b/.test(lw),'"the only" '+(/\bthe only\b/.test(lw)?'found: avoid it to stay timeless':'not used')],[!tech,tech?'Mentions technology: it may date quickly':'No technology references found']];
+  $('#auto').innerHTML=rows.map(r=>`<li><span class="${r[0]?'ok':'no'}" aria-hidden="true">${r[0]?'✓':'✗'}</span><span>${r[1]}</span></li>`).join('');
+  $('#score').textContent=ticks.size+' of 6 principles ticked';
+}
+$('#manual').addEventListener('change',e=>{const i=e.target.id;e.target.checked?ticks.add(i):ticks.delete(i);check()});
+$('#sl').addEventListener('input',check);check();
+
+route();
+}
+</script>
+</body>
+</html>
